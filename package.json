@@ -1,0 +1,16 @@
+{
+  "name": "@shiprepo/cli",
+  "version": "0.1.0",
+  "description": "Fix bugs and open pull requests from your terminal. AI agents that read your repo, run tests in a sandbox, and push a PR you can review.",
+  "type": "module",
+  "bin": { "shiprepo": "./bin/shiprepo.js" },
+  "files": ["bin", "README.md"],
+  "scripts": { "start": "node bin/shiprepo.js" },
+  "keywords": ["ai", "pull-request", "devtools", "automation", "openapi", "agents", "code-generation"],
+  "homepage": "https://shiprepo.com",
+  "repository": { "type": "git", "url": "git+https://github.com/MeridianOSdev/shiprepo-cli.git" },
+  "bugs": "https://github.com/MeridianOSdev/shiprepo-cli/issues",
+  "author": "ShipRepo",
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
